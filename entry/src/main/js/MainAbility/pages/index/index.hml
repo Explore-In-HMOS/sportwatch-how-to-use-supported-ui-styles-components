@@ -1,0 +1,32 @@
+<div class="container">
+    <swiper class="swiper" loop="false">
+        <div class="page">
+            <text class="page-title">Text Styles</text>
+            <text class="text-sample">Aa</text>
+            <text class="font-name">SourceHanSansSC-Regular</text>
+            <text class="body-text">Regular weight only</text>
+            <text class="caption-text">No bold, no custom fonts</text>
+        </div>
+
+        <div class="page">
+            <text class="page-title">Shape and Color</text>
+            <div class="card">
+                <text class="card-text">Single radius</text>
+            </div>
+            <div class="swatch-row">
+                <div class="swatch swatch-blue"></div>
+                <div class="swatch swatch-green"></div>
+                <div class="swatch swatch-orange"></div>
+            </div>
+            <text class="caption-text">Solid fills, no gradient</text>
+        </div>
+
+        <div class="page">
+            <text class="page-title">Built-in Chart</text>
+            <chart class="chart" type="line" ref="levelChart"
+                   options="{{ lineOps }}" datasets="{{ lineData }}"></chart>
+            <text class="crown-value">Level: {{ crownValue }}</text>
+            <text class="caption-text">Rotate crown to change level</text>
+        </div>
+    </swiper>
+</div>
